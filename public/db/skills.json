@@ -422,7 +422,7 @@
 	},
     "arms_cache": {
         "name": "Arms Cache",
-        "description": "BASIC: 2 points\tYour grenade case and ordnance bag now hold 50% more grenades.\nACE: 4 points\tYou can now carry an additional grenade case and ordnance bag.",
+        "description": "BASIC: 2 points\tYour grenade case now holds 50% more grenades.\nACE: 4 points\tYou can now carry an additional grenade case.",
         "basic": 2,
         "ace": 4,
         "tier": 2,
@@ -440,7 +440,7 @@
     },
     "powder_keg": {
         "name": "Powder Keg",
-        "description": "BASIC: 3 points\tThe blast radius of your individual Grenades, Grenade Launchers and Rocket Launchers is increased by 20%.\nACE: 6 points\tYour individual Grenades, Grenade Launchers and Rocket Launchers have their damage falloff within the blast radius reduced by 66%.",
+        "description": "BASIC: 3 points\tYour individual Grenades, Grenade Launchers and Rocket Launchers have their blast radius increased by 20% and damage falloff within the blast radius reduced by 20%.\nACE: 6 points\tExplosions caused by your individual Grenades, Grenade Launchers and Rocket Launchers deal an extra 50% damage to Bulldozers and Shields.",
         "basic": 3,
         "ace": 6,
         "tier": 3,
