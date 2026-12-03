@@ -551,5 +551,21 @@
 			"adrenaline_rush",
 			"all_in"
 		]
+	},
+	"burglar": {
+		"name": "Burglar",
+		"description": "The natural dexterity of the Burglar has benefits beyond merely breaking and entering. Being nimble allows the Burglar to bag bodies and answer pagers faster. They stay alive by staying out of the way.",
+		"perks": [
+			"winston_wolfe",
+			"counterstrike",
+			"dutch_courage",
+			"inside_man",
+			"bag_of_tricks",
+			"refund",
+			"breath_of_fresh_air",
+			"adrenaline_rush",
+			"camera_loop"
+		]
 	}
+
 }

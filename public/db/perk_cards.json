@@ -384,7 +384,7 @@
 	},
 	"overclocked": {
 		"name": "Overclocked",
-		"description": "Your drill and saw timer is decreased by 30%.\nYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks."
+		"description": "Your drill and saw timer is decreased by 30%."
 	},
 	"watch_my_back": {
 		"name": "Watch My Back",
@@ -1015,5 +1015,25 @@
         "name": "Fleet-Footed", 
         "description": "Your crouched and carry movement speed is increased by 10%.",
         "is_copycat_boost": true
-    }
+    },
+	"winston_wolfe": {
+        "name": "Winston Wolfe", 
+        "description": "You bag corpses 50% faster."
+	},
+	"dutch_courage": {
+        "name": "Dutch Courage", 
+        "description": "You answer pagers 25% faster."
+	},
+	"bag_of_tricks": {
+        "name": "Bag of Tricks", 
+        "description": "You gain 1 additional body bag in your inventory.\nYour body bag inventory space is expanded to 3."
+	},
+	"breath_of_fresh_air": {
+        "name": "Breath of Fresh Air", 
+        "description": "You can freely rotate your view while interacting with something."
+	},
+	"camera_loop": {
+        "name": "Camera Loop", 
+        "description": "You gain the ability to disable 1 camera from detecting you and your crew.\nEffect lasts for 25 seconds."
+	}
 }

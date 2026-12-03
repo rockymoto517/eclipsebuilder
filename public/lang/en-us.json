@@ -355,7 +355,7 @@
 		},
 		"overclocked": {
 			"name": "Overclocked",
-			"description": "Your drill and saw timer is decreased by 30%.\nYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks."
+			"description": "Your drill and saw timer is decreased by 30%."
 		},
 		"watch_my_back": {
 			"name": "Watch My Back",
@@ -720,6 +720,31 @@
             "name": "Fleet-Footed", 
             "description": "Your crouched and carry movement speed is increased by 10%."
         },
+		"fleet-footed": {
+			"name": "Fleet-Footed", 
+			"description": "Your crouched and carry movement speed is increased by 10%.",
+			"is_copycat_boost": true
+		},
+		"winston_wolfe": {
+			"name": "Winston Wolfe", 
+			"description": "You bag corpses 50% faster."
+		},
+		"dutch_courage": {
+			"name": "Dutch Courage", 
+			"description": "You answer pagers 25% faster."
+		},
+		"bag_of_tricks": {
+			"name": "Bag of Tricks", 
+			"description": "You gain 1 additional body bag in your inventory.\nYour body bag inventory space is expanded to 3."
+		},
+		"breath_of_fresh_air": {
+			"name": "Breath of Fresh Air", 
+			"description": "You can freely rotate your view while interacting with something."
+		},
+		"camera_loop": {
+			"name": "Camera Loop", 
+			"description": "You gain the ability to disable 1 camera from detecting you and your crew.\nEffect lasts for 25 seconds."
+		},
 		"cold_table_warm_gun": {
 			"name": "Cold Table, Warm Gun",
 			"description": "Your experience gained during the heist is increased by 10%."
@@ -837,6 +862,10 @@
 		"wildcard": {
 			"name": "Wildcard",
 			"description": "Wildcard is the one who walks in with nothing up his sleeve&ndash;and still walks out with the pot. No tells. No bluff. Just steel nerves and perfect reads. While others hide behind stacked decks, wildcard plays every hand straight, trusting in timing, instinct, and the sharp edge of experience.\nEvery heist is a gamble, but he doesn't chase luck&ndash;he makes it. No wild cards in his hand, because he is the wild card. High risk. High stakes. And when the job's done, he doesn't just walk away&ndash;he cashes out."
+		},
+		"burglar": {
+			"name": "Burglar",
+			"description": "The natural dexterity of the Burglar has benefits beyond merely breaking and entering. Being nimble allows the Burglar to bag bodies and answer pagers faster. They stay alive by staying out of the way."
 		}
     },
     "skills": {
@@ -1187,7 +1216,7 @@
 		},
 		"ghost_wiring": {
 			"name": "Ghost Wiring",
-			"description": "BASIC: 3 points\tDrills and saws are silent. Civilians and guards must see the drill or saw in order to become alerted.\nACE: 6 points\tYou gain the ability to disable 1 camera from detecting you and your crew.\nEffect lasts for 25 seconds."
+			"description": "BASIC: 3 points\tDrills and saws are silent. Civilians and guards must see the drill or saw in order to become alerted.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks."
 		},
         "kickstarter": {
             "name": "Kickstarter",

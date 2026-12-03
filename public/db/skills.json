@@ -374,7 +374,7 @@
     },
     "ghost_wiring": {
         "name": "Ghost Wiring",
-        "description": "BASIC: 3 points\tDrills and saws are silent. Civilians and guards must see the drill or saw in order to become alerted.\nACE: 6 points\tYou gain the ability to disable 1 camera from detecting you and your crew.\nEffect lasts for 25 seconds.",
+        "description": "BASIC: 3 points\tDrills and saws are silent. Civilians and guards must see the drill or saw in order to become alerted.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks.",
         "basic": 3,
         "ace": 6,
         "tier": 3,
