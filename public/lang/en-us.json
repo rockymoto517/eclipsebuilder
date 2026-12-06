@@ -120,7 +120,7 @@
 		},
 		"get_in_line": { 
 			"name": "Get in Line", 
-			"description": "You can now have 2 additional hostages following you at the same time.\nYour shout distance is increased by 50%." 
+			"description": "You can now have 2 additional hostages following you at the same time.\nAll of your crew's hostages' following speed is increased by 50%.\nYour shout distance is increased by 50%." 
 		},
 		"resupply_clause": { 
 			"name": "Resupply Clause", 
@@ -618,7 +618,7 @@
         },
         "imperturbable": {
             "name": "Imperturbable",
-            "description": "While your health is below 25% your Stoic Hip Flask recharges 35% faster."
+            "description": "While your health is below 33% your Stoic Hip Flask recharges 50% faster."
         },
         "enduring": {
             "name": "Enduring",
@@ -674,15 +674,15 @@
         },
         "stalwart": {
             "name": "Stalwart",
-			"description": "The Leech Ampule duration is increased to 8 seconds.\nAnytime you take damage, your crewmates are healed for 2 health."
+			"description": "The Leech Ampule duration is increased to 8 seconds.\nAnytime you take damage, your crewmates are healed for 3 health."
         },
         "built_different": {
             "name": "Built Different",
-            "description": "While your health is below 25% your Leech Ampule recharges 35% faster."
+            "description": "While your health is below 33% your Leech Ampule recharges 50% faster."
         },
         "symbiosis": {
             "name": "Symbiosis",
-            "description": "Your maximum health is increased by 20%.\nTaking damage now heals crewmates for 4 health."
+            "description": "Your maximum health is increased by 20%.\nTaking damage now heals crewmates for 6 health."
         },
         "tactical_reload": {
             "name": "Tactical Reload",
@@ -1067,7 +1067,7 @@
         },
         "rifleman": {
             "name": "Rifleman",
-            "description": "BASIC: 2 points\tThe time it takes for your aim to recenter after the last shot is reduced by 33%.\nACE: 4 points\tThe time it takes for your weapon's accuracy to recover after the last shot in single fire mode is reduced by 50%."
+            "description": "BASIC: 2 points\tThe time it takes for your aim to recenter after the last shot passes 33% faster.\nACE: 4 points\tThe time it takes for your weapon's accuracy to recover after the last shot in single fire mode is reduced by 50%."
         },
         "marksman": {
             "name": "Marksman",
@@ -1214,13 +1214,13 @@
 			"name": "Carpet Bombing",
 			"description": "BASIC: 4 points\tExplosions caused by your individual Grenades, Grenade Launchers and Rocket Launchers release a cluster of 4 small grenades.\nEach grenade has a 2.5m blast radius and deals 25% of the main grenade's damage.\nYour total throwable capacity is increased by 100%.\nACE: 8 points\tExplosions caused by your Grenade Launchers and Rocket Launchers release a cluster of grenades as well.\nNote: Fire pool and gas cloud grenades do not release clusters."
 		},
-		"ghost_wiring": {
-			"name": "Ghost Wiring",
-			"description": "BASIC: 3 points\tDrills and saws are silent. Civilians and guards must see the drill or saw in order to become alerted.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks."
+		"kickstarter": {
+			"name": "Kickstarter",
+			"description": "BASIC: 3 points\tDrills and saws are silent. Civilians and guards must see the drill or saw in order to become alerted.\nIn loud, police will take 45 seconds to notice and start sending reinforcements to the drill or saw.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks."
 		},
         "kickstarter": {
             "name": "Kickstarter",
-            "description": "BASIC: 3 points\tYour drills and saws will automatically restart 60 seconds after breaking.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks."
+            "description": "BASIC: 3 points\tYour drills and saws will automatically restart 60 seconds after breaking.\nIn loud, police will take 45 seconds to notice and start sending reinforcements to the drill or saw.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks."
         },
         "steady_grip": {
             "name": "Steady Grip",

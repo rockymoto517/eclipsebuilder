@@ -45,7 +45,7 @@
 	},
 	"get_in_line": { 
 		"name": "Get in Line", 
-		"description": "You can now have 2 additional hostages following you at the same time.\nYour shout distance is increased by 50%." 
+		"description": "You can now have 2 additional hostages following you at the same time.\nAll of your crew's hostages' following speed is increased by 50%.\nYour shout distance is increased by 50%." 
 	},
 	"resupply_clause": { 
 		"name": "Resupply Clause", 
@@ -805,7 +805,7 @@
     },
     "imperturbable": {
         "name": "Imperturbable",
-        "description": "While your health is below 25% your Stoic Hip Flask recharges 35% faster."
+        "description": "While your health is below 33% your Stoic Hip Flask recharges 50% faster."
     },
     "enduring": {
         "name": "Enduring",
@@ -918,15 +918,15 @@
     },
     "stalwart": {
         "name": "Stalwart",
-        "description": "The Leech Ampule duration is increased to 8 seconds.\nAnytime you take damage, your crewmates are healed for 2 health."
+        "description": "The Leech Ampule duration is increased to 8 seconds.\nAnytime you take damage, your crewmates are healed for 3 health."
     },
     "built_different": {
         "name": "Built Different",
-        "description": "While your health is below 25% your Leech Ampule recharges 35% faster."
+        "description": "While your health is below 33% your Leech Ampule recharges 50% faster."
     },
     "symbiosis": {
         "name": "Symbiosis",
-		"description": "Your maximum health is increased by 20%.\nTaking damage now heals crewmates for 4 health.",
+		"description": "Your maximum health is increased by 20%.\nTaking damage now heals crewmates for 6 health.",
         "stats": [
             {
                 "id": 74,

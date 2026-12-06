@@ -118,7 +118,7 @@
     },
     "rifleman": {
         "name": "Rifleman",
-        "description": "BASIC: 2 points\tThe time it takes for your aim to recenter after the last shot is reduced by 33%.\nACE: 4 points\tThe time it takes for your weapon's accuracy to recover after the last shot in single fire mode is reduced by 50%.",
+        "description": "BASIC: 2 points\tThe time it takes for your aim to recenter after the last shot passes 33% faster.\nACE: 4 points\tThe time it takes for your weapon's accuracy to recover after the last shot in single fire mode is reduced by 50%.",
         "basic": 2,
         "ace": 4,
         "tier": 2,
@@ -372,9 +372,9 @@
         "subtree": "engineer",
         "tree": "tactician"
     },
-    "ghost_wiring": {
-        "name": "Ghost Wiring",
-        "description": "BASIC: 3 points\tDrills and saws are silent. Civilians and guards must see the drill or saw in order to become alerted.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks.",
+    "kickstarter": {
+        "name": "Kickstarter",
+        "description": "BASIC: 3 points\tYour drills and saws will automatically restart 60 seconds after breaking.\nIn loud, police will take 45 seconds to notice and start sending reinforcements to the drill or saw.\nACE: 6 points\tYou gain the ability to fix a broken drill or saw with 3 consecutive melee attacks.",
         "basic": 3,
         "ace": 6,
         "tier": 3,
