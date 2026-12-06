@@ -61,7 +61,7 @@
 		},
 		"refund": {
 			"name": "Refund",
-			"description": "You will now find a throwable once every 50 ammo pickups."
+			"description": "You will now find a throwable once every 33 ammo pickups."
 		},
 		"counterstrike": {
 			"name": "Counterstrike",
